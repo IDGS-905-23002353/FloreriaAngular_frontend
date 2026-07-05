@@ -1,1 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --verde-profundo: #4a5d4e;
+  --rosa-suave: #f8e1e1;
+  --crema: #fffdf5;
+  --acentuado: #d4a5a5;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: var(--crema);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}

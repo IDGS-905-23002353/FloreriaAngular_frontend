@@ -1,0 +1,26 @@
+<div class="productos-container">
+  <div class="controles">
+    <input type="text" [(ngModel)]="filtroBusqueda" placeholder="Buscar por nombre...">
+    <select [(ngModel)]="categoriaSeleccionada">
+      <option value="Todas">Todas las categorías</option>
+      <option value="Ramos de Ocasión">Ramos de Ocasión</option>
+      <option value="Plantas y Macetas">Plantas y Macetas</option>
+      <option value="Arreglos Especiales">Arreglos Especiales</option>
+    </select>
+  </div>
+
+ <div class="galeria">
+  @for (p of productosFiltrados; track p.id) {
+    <div class="tarjeta">
+      <img [src]="p.imagenUrl" [alt]="p.nombre">
+      <div class="info-producto">
+        <h3>{{p.nombre}}</h3>
+       
+        <p class="descripcion">{{p.descripcion}}</p>
+        
+        <p class="precio">{{p.precio | currency:'USD':'symbol'}}</p>
+        <button class="btn-comprar">Ver detalle</button>
+      </div>
+    </div>
+  }
+</div>
